@@ -1,0 +1,15 @@
+/* Hoja principal: importa la base y las secciones en el mismo orden que antes */
+@import url("base.css");
+@import url("sections/header.css");
+@import url("sections/hero.css");
+@import url("sections/problem.css");
+@import url("sections/features.css");
+@import url("sections/how-it-works.css");
+@import url("sections/audience.css");
+@import url("sections/try-lumi.css");
+@import url("sections/pricing.css");
+@import url("sections/videos.css");
+@import url("sections/validation.css");
+@import url("sections/about-us.css");
+@import url("sections/faq.css");
+@import url("sections/footer.css");
